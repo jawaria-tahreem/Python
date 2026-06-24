@@ -1,0 +1,2 @@
+nums=[4,2,8,1]
+print(max(nums))

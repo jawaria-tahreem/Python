@@ -1,0 +1,2 @@
+name="Jawaria"
+print(name)
